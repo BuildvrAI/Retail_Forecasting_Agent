@@ -1,0 +1,13 @@
+id,country,state,city,name,format,channel,size,sqft
+MUM01,India,Maharashtra,Mumbai,Colaba Flagship,Flagship,Stores,2.4,18400
+DEL02,India,Delhi,New Delhi,Connaught Place,Core,Stores,1.0,7200
+BLR03,India,Karnataka,Bengaluru,Indiranagar,Core,Stores,0.85,6100
+HYD04,India,Telangana,Hyderabad,Banjara Hills,Flagship,Stores,1.9,14200
+CHE05,India,Tamil Nadu,Chennai,Nungambakkam,Core,Stores,1.1,7900
+PUN06,India,Maharashtra,Pune,Koregaon Park,Core,Stores,0.8,5400
+KOL07,India,West Bengal,Kolkata,Park Street,Core,Stores,0.9,6300
+AHM08,India,Gujarat,Ahmedabad,Satellite,Flagship,Stores,2.2,16800
+JAI09,India,Rajasthan,Jaipur,C-Scheme,Core,Stores,1.05,6900
+LKO10,India,Uttar Pradesh,Lucknow,Hazratganj,Core,Stores,0.75,5200
+COK11,India,Kerala,Kochi,Fort Kochi,Outlet,Stores,1.2,8800
+WEB12,India,Pan-India,Online,threadline.in,Digital,Online,3.1,0
